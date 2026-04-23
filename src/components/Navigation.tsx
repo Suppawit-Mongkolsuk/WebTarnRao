@@ -22,7 +22,7 @@ export function Navigation() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <div className="text-2xl font-bold bg-linear-to-r from-amber-500 to-amber-200 bg-clip-text text-transparent">
-          ตาลเรา
+          ตาลทอง
         </div>
         <div className="hidden md:flex gap-8">
           <a href="#origin" className="text-zinc-300 hover:text-amber-400 transition-colors">

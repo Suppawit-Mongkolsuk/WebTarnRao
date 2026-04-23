@@ -109,10 +109,10 @@ export function CallToAction() {
       >
         <div className="border-t border-zinc-800 pt-8 text-center">
           <div className="text-2xl mb-4 bg-linear-to-r from-amber-500 to-amber-200 bg-clip-text text-transparent">
-            ตาลเรา
+            ตาลทอง
           </div>
           <p className="text-zinc-500 text-sm">
-            © 2026 ตาลเรา - นมข้นหวานจากน้ำตาลโตนด. All rights reserved.
+            © 2026 ตาลทอง - นมข้นหวานจากน้ำตาลโตนด. All rights reserved.
           </p>
         </div>
       </motion.div>

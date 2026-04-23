@@ -47,7 +47,7 @@ export function OrderModal({ isOpen, onClose }: OrderModalProps) {
                   transition={{ delay: 0.2 }}
                 >
                   <h3 className="text-3xl mb-2 bg-linear-to-r from-amber-400 to-amber-200 bg-clip-text text-transparent">
-                    สั่งซื้อ ตาลเรา
+                    สั่งซื้อ ตาลทอง
                   </h3>
                   <p className="text-zinc-400 mb-6">
                     สแกน QR Code เพื่อสั่งซื้อผ่าน LINE OA

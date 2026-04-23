@@ -47,7 +47,7 @@ export function ProductShowcase() {
             <div className="relative">
               <img
                 src={productImage}
-                alt="ตาลเรา - นมข้นหวานจากน้ำตาลโตนด"
+                alt="ตาลทอง - นมข้นหวานจากน้ำตาลโตนด"
                 className="w-full max-w-md mx-auto drop-shadow-2xl"
               />
             </div>
@@ -72,7 +72,7 @@ export function ProductShowcase() {
                 </motion.div>
 
                 <h3 className="text-4xl md:text-5xl mb-4 text-amber-300">
-                  ตาลเรา
+                  ตาลทอง
                 </h3>
                 <p className="text-2xl text-amber-500 mb-6">
                   นมข้นหวานจากน้ำตาลโตนด

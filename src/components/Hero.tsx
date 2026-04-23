@@ -56,7 +56,7 @@ export function Hero() {
               className="text-5xl md:text-7xl mb-6"
             >
               <span className="bg-linear-to-r from-amber-200 via-amber-400 to-amber-200 bg-clip-text text-transparent">
-                ตาลเรา
+                ตาลทอง
               </span>
             </motion.h1>
 
@@ -103,7 +103,7 @@ export function Hero() {
           >
             <img
               src={productImage}
-              alt="ตาลเรา - นมข้นหวานจากน้ำตาลโตนด"
+              alt="ตาลทอง - นมข้นหวานจากน้ำตาลโตนด"
               className="w-full max-w-lg mx-auto drop-shadow-2xl"
             />
 

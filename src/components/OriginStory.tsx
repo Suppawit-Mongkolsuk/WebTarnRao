@@ -36,7 +36,7 @@ export function OriginStory() {
     },
     {
       time: 'ถึงมือคุณ',
-      title: 'ตาลเรา',
+      title: 'ตาลทอง',
       desc: 'นมข้นหวานพรีเมียมที่พร้อมมอบความอร่อยให้คุณ',
       image: productImage,
     },
